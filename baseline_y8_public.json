@@ -1,0 +1,794 @@
+{
+  "assessment": {
+    "version": "1.0",
+    "year": 8,
+    "title": "Charterhouse Almaty Computer Science Baseline — Year 8",
+    "question_count": 30
+  },
+  "questions": [
+    {
+      "id": "Y8_PROG_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "names = [\"Ana\", \"Ben\", \"Cara\"]\nprint(names)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "All three names"
+        },
+        {
+          "id": "B",
+          "text": "Only the first name, Ana"
+        },
+        {
+          "id": "C",
+          "text": "The word names"
+        },
+        {
+          "id": "D",
+          "text": "The number 3"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_SYS_01",
+      "type": "single_choice",
+      "prompt": "A student is typing an essay. The essay has never been saved. The power to the computer is suddenly cut off. When the computer is switched on again, the essay has gone. What is the best explanation?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
+        },
+        {
+          "id": "B",
+          "text": "The processor was damaged when the power stopped, so it lost the essay."
+        },
+        {
+          "id": "C",
+          "text": "The keyboard cleared the text it had sent when the power stopped."
+        },
+        {
+          "id": "D",
+          "text": "The essay was saved to storage, but storage needs power to keep files."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_CODE_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "points = 5\npoints = points + 2\npoints = points - 1\nprint(points)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "id": "Y8_SEC_01",
+      "type": "single_choice",
+      "prompt": "A student downloads a free game from a website they do not know. After installing it, the computer becomes slow, and adverts appear on the screen even when no browser is open. What has most likely happened?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Unwanted software was installed together with the game."
+        },
+        {
+          "id": "B",
+          "text": "The game uses a lot of memory while it is running, so adverts appear."
+        },
+        {
+          "id": "C",
+          "text": "The hard drive is now full, so the computer shows adverts instead of files."
+        },
+        {
+          "id": "D",
+          "text": "The internet connection has become slower, which makes the computer slow."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_LOG_01",
+      "type": "ordering",
+      "prompt": "A program checks whether a password is long enough. Put the four instructions into a working order.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Display the result."
+        },
+        {
+          "id": "B",
+          "text": "Ask the user to type a password."
+        },
+        {
+          "id": "C",
+          "text": "Count the characters in the password."
+        },
+        {
+          "id": "D",
+          "text": "Compare the count with 8."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_PROG_01",
+      "type": "single_choice",
+      "prompt": "What does this program do?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "for i in range(3):\n    print(\"Go\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It displays the word Go three times."
+        },
+        {
+          "id": "B",
+          "text": "It displays the word Go once."
+        },
+        {
+          "id": "C",
+          "text": "It displays the numbers 0, 1 and 2."
+        },
+        {
+          "id": "D",
+          "text": "It displays the word Go and never stops."
+        }
+      ]
+    },
+    {
+      "id": "Y8_DATA_02",
+      "type": "multi_select",
+      "prompt": "Select all of the statements that are correct.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A photograph is stored by a computer as a pattern of 0s and 1s."
+        },
+        {
+          "id": "B",
+          "text": "A song is stored by a computer as a pattern of 0s and 1s."
+        },
+        {
+          "id": "C",
+          "text": "Text is stored as letters, not as 0s and 1s."
+        },
+        {
+          "id": "D",
+          "text": "Only numbers can be stored as 0s and 1s."
+        }
+      ]
+    },
+    {
+      "id": "Y8_SYS_01",
+      "type": "single_choice",
+      "prompt": "Which task is carried out by the processor?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Carrying out the instructions in a program"
+        },
+        {
+          "id": "B",
+          "text": "Keeping files after the computer is switched off"
+        },
+        {
+          "id": "C",
+          "text": "Showing the finished picture on the screen"
+        },
+        {
+          "id": "D",
+          "text": "Connecting the computer to other computers"
+        }
+      ]
+    },
+    {
+      "id": "Y8_NET_01",
+      "type": "single_choice",
+      "prompt": "A student opens a website that is not stored on the school computer. The page appears on the screen. Which statement best describes where the information comes from?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Another computer sends the website data to the student's computer."
+        },
+        {
+          "id": "B",
+          "text": "The student's own computer creates the website data itself."
+        },
+        {
+          "id": "C",
+          "text": "The cables hold the website data until someone asks for it."
+        },
+        {
+          "id": "D",
+          "text": "The school's router keeps a copy of every website."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_SEC_01",
+      "type": "single_choice",
+      "prompt": "A student receives an email from an address they do not recognise. It says: \"Your school account will be closed today. Click this link and type your username and password to keep it open.\" What is the safest action?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not click the link, and report the email to a teacher or to the IT department."
+        },
+        {
+          "id": "B",
+          "text": "Click the link and type the username and password quickly, so the account stays open."
+        },
+        {
+          "id": "C",
+          "text": "Reply to the email and ask the sender whether the message is real."
+        },
+        {
+          "id": "D",
+          "text": "Change the account password first, then click the link and sign in with the new password."
+        }
+      ]
+    },
+    {
+      "id": "Y8_LOG_01",
+      "type": "single_choice",
+      "prompt": "Which password best shows that this rule is not good enough?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A website uses this rule:\n\nA password is treated as strong if it has more than 8 characters."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "aaaaaaaaaa"
+        },
+        {
+          "id": "B",
+          "text": "12345678"
+        },
+        {
+          "id": "C",
+          "text": "Kp7$wq2Ln"
+        },
+        {
+          "id": "D",
+          "text": "Rt4&xz"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_DATA_01",
+      "type": "single_choice",
+      "prompt": "A row of 3 lamps is used to send signals. Each lamp can only be ON or OFF. How many different patterns can the row of 3 lamps show?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_CODE_02",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "temperature = 15\n\nif temperature > 20:\n    print(\"Warm\")\nelse:\n    print(\"Cold\")\n\nprint(\"Done\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cold, then Done"
+        },
+        {
+          "id": "B",
+          "text": "Warm, then Done"
+        },
+        {
+          "id": "C",
+          "text": "Cold only"
+        },
+        {
+          "id": "D",
+          "text": "Warm, then Cold, then Done"
+        }
+      ]
+    },
+    {
+      "id": "Y8_DATA_01",
+      "type": "ordering",
+      "prompt": "Put the four patterns in order, from the smallest value to the largest value.",
+      "stimulus": {
+        "kind": "table",
+        "columns": [
+          "Digit position",
+          "1st",
+          "2nd",
+          "3rd",
+          "4th"
+        ],
+        "rows": [
+          [
+            "Value of a 1 in this position",
+            "8",
+            "4",
+            "2",
+            "1"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0110"
+        },
+        {
+          "id": "B",
+          "text": "1001"
+        },
+        {
+          "id": "C",
+          "text": "0011"
+        },
+        {
+          "id": "D",
+          "text": "1100"
+        }
+      ]
+    },
+    {
+      "id": "Y8_PROG_02",
+      "type": "single_choice",
+      "prompt": "Which statement about this program is correct?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "price = 100\ndiscount = int(input(\"Discount percent: \"))\nfinal = price - (price * discount / 100)\nprint(final)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The price is fixed inside the program. The discount is supplied while the program runs."
+        },
+        {
+          "id": "B",
+          "text": "Both the price and the discount are supplied while the program runs."
+        },
+        {
+          "id": "C",
+          "text": "Both the price and the discount are fixed inside the program."
+        },
+        {
+          "id": "D",
+          "text": "The price is supplied while the program runs. The discount is fixed inside the program."
+        }
+      ]
+    },
+    {
+      "id": "Y8_PROG_04",
+      "type": "single_choice",
+      "prompt": "Both programs display the total of the numbers in the list. A fourth number is now added to the list in each program. Which statement is then correct?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "# Program 1\nnumbers = [4, 8, 2]\nprint(numbers[0] + numbers[1] + numbers[2])\n\n# Program 2\nnumbers = [4, 8, 2]\ntotal = 0\nfor n in numbers:\n    total = total + n\nprint(total)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Program 2 still gives the correct total. Program 1 does not."
+        },
+        {
+          "id": "B",
+          "text": "Both programs still give the correct total."
+        },
+        {
+          "id": "C",
+          "text": "Program 1 still gives the correct total. Program 2 does not."
+        },
+        {
+          "id": "D",
+          "text": "Neither program gives the correct total any more."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_NET_01",
+      "type": "single_choice",
+      "prompt": "A school connects all of its computers together on a network. Which task becomes possible only because the computers are connected?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A student opens the same shared file from any computer in the school."
+        },
+        {
+          "id": "B",
+          "text": "A student types text into a document."
+        },
+        {
+          "id": "C",
+          "text": "A student saves a file onto the computer they are sitting at."
+        },
+        {
+          "id": "D",
+          "text": "A student prints to a printer plugged directly into their own computer."
+        }
+      ]
+    },
+    {
+      "id": "Y8_DATA_03",
+      "type": "numeric",
+      "prompt": "A school has 20 clubs. Each club is given a different code. Every code is made only of 0s and 1s, and all the codes must be the same length. What is the smallest number of digits each code can have?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": []
+    },
+    {
+      "id": "Y8_NET_02",
+      "type": "multi_select",
+      "prompt": "Select all of the tasks that still work.",
+      "stimulus": {
+        "kind": "text",
+        "content": "A school has its own local network. The shared drive and the printers are on that network.\n\nOne morning the connection between the school and the internet fails. The local network keeps working normally."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Opening a file from the school shared drive."
+        },
+        {
+          "id": "B",
+          "text": "Printing to a printer on the school network."
+        },
+        {
+          "id": "C",
+          "text": "Opening a news website."
+        },
+        {
+          "id": "D",
+          "text": "Sending an email to someone outside the school."
+        }
+      ]
+    },
+    {
+      "id": "Y8_CODE_03",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "word = \"computer\"\nresult = \"\"\n\nfor letter in word:\n    result = letter + result\n\nprint(result)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "computer"
+        },
+        {
+          "id": "B",
+          "text": "retupmoc"
+        },
+        {
+          "id": "C",
+          "text": "c"
+        },
+        {
+          "id": "D",
+          "text": "r"
+        }
+      ]
+    },
+    {
+      "id": "Y8_CODE_02",
+      "type": "numeric",
+      "prompt": "What number will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "numbers = [4, 9, 2, 7, 5]\ncount = 0\n\nfor n in numbers:\n    if n > 4:\n        count = count + 1\n\nprint(count)"
+      },
+      "options": []
+    },
+    {
+      "id": "Y8_SEC_03",
+      "type": "single_choice",
+      "prompt": "An attacker has stolen the password for an account that uses this second step. Why does the account still have some protection?",
+      "stimulus": {
+        "kind": "text",
+        "content": "Some accounts use a second step when signing in.\n\nAfter the password is typed, a code is sent to the owner's phone. That code must be typed in as well."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The attacker also needs access to the code sent to the owner's phone."
+        },
+        {
+          "id": "B",
+          "text": "The second step makes the stolen password longer and harder to guess."
+        },
+        {
+          "id": "C",
+          "text": "The second step changes the password automatically each time it is used."
+        },
+        {
+          "id": "D",
+          "text": "The second step hides the account so that attackers cannot find it."
+        }
+      ]
+    },
+    {
+      "id": "Y8_PROG_03",
+      "type": "multi_select",
+      "prompt": "Select all of the statements that are correct about this program.",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "def area(length, width):\n    return length * width\n\nprint(area(3, 4))\nprint(area(10, 2))"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The instructions for working out an area are written once and used twice."
+        },
+        {
+          "id": "B",
+          "text": "The program displays 12 and then 20."
+        },
+        {
+          "id": "C",
+          "text": "The two values in the brackets are the same every time the area instructions are used."
+        },
+        {
+          "id": "D",
+          "text": "The area instructions must be written again before they can be used a second time."
+        }
+      ]
+    },
+    {
+      "id": "Y8_NET_03",
+      "type": "single_choice",
+      "prompt": "A school keeps its shared files on a server inside the school building. It decides to move those files to a storage service on the internet instead. Which statement describes the most likely effect?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The files can now be reached from home, but reaching them depends on the internet connection working."
+        },
+        {
+          "id": "B",
+          "text": "The files can now be reached from home, and reaching them no longer depends on any connection."
+        },
+        {
+          "id": "C",
+          "text": "Nothing changes, because shared files are always kept on the internet anyway."
+        },
+        {
+          "id": "D",
+          "text": "The files can still be reached only from inside the school, exactly as before."
+        }
+      ]
+    },
+    {
+      "id": "Y8_CODE_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "count = 10\n\nwhile count > 6:\n    count = count - 2\n\nprint(count)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "id": "Y8_LOG_02",
+      "type": "ordering",
+      "prompt": "Put the four steps into a working order so that the method finds the largest number in a list.",
+      "stimulus": {
+        "kind": "text",
+        "content": "A method must find the largest number in a list. The numbers are in no particular order.\n\nIn the finished method, the two middle steps repeat together, over and over, until there are no numbers left."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Look at the next number in the list."
+        },
+        {
+          "id": "B",
+          "text": "Set the largest so far to the first number in the list."
+        },
+        {
+          "id": "C",
+          "text": "If that number is larger than the largest so far, make it the new largest so far."
+        },
+        {
+          "id": "D",
+          "text": "When there are no numbers left, display the largest so far."
+        }
+      ]
+    },
+    {
+      "id": "Y8_SYS_02",
+      "type": "single_choice",
+      "prompt": "A computer opens a large video file from its own hard drive. Opening the file takes a very long time. A test shows that almost all of the waiting time is spent reading the file from the drive. Once the file has loaded, editing it is smooth and fast. Which change would most directly reduce the time taken to open the file?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Replace the hard drive with faster storage."
+        },
+        {
+          "id": "B",
+          "text": "Add more memory."
+        },
+        {
+          "id": "C",
+          "text": "Fit a faster processor."
+        },
+        {
+          "id": "D",
+          "text": "Use a faster internet connection."
+        }
+      ]
+    },
+    {
+      "id": "Y8_LOG_03",
+      "type": "single_choice",
+      "prompt": "Which statement about the two methods is correct?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A list of 1000 names is in alphabetical order. A name must be found in it.\n\nMethod A: check the first name, then the second, then the third, and so on until the name is found.\n\nMethod B: check the name in the middle of the list. If the wanted name comes earlier in the alphabet, throw away the second half. If it comes later, throw away the first half. Repeat with what is left."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Method B usually checks far fewer names, but it works only because the list is in alphabetical order."
+        },
+        {
+          "id": "B",
+          "text": "Method B usually checks far fewer names, and it works just as well on a list in any order."
+        },
+        {
+          "id": "C",
+          "text": "Method A usually checks fewer names, because it starts at the beginning."
+        },
+        {
+          "id": "D",
+          "text": "Both methods check about the same number of names."
+        }
+      ]
+    },
+    {
+      "id": "Y8_SEC_02",
+      "type": "multi_select",
+      "prompt": "Select all of the actions that increase the risk to a person's accounts and files.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Using the same password for several different accounts."
+        },
+        {
+          "id": "B",
+          "text": "Installing a program from a link sent by a stranger."
+        },
+        {
+          "id": "C",
+          "text": "Locking the screen when leaving the computer."
+        },
+        {
+          "id": "D",
+          "text": "Turning on a second verification step for an account."
+        }
+      ]
+    },
+    {
+      "id": "Y8_SYS_03",
+      "type": "short_text",
+      "prompt": "A computer has plenty of permanent storage space. It needs more room to hold several programs while those programs are running at the same time. Which part should be increased?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": []
+    }
+  ]
+}

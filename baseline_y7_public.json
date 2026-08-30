@@ -1,0 +1,496 @@
+{
+  "assessment": {
+    "version": "1.0",
+    "year": 7,
+    "title": "Charterhouse Almaty Computer Science Baseline — Year 7",
+    "question_count": 18
+  },
+  "questions": [
+    {
+      "id": "ANCHOR_PROG_01",
+      "type": "single_choice",
+      "prompt": "What does this program do?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "for i in range(3):\n    print(\"Go\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It displays the word Go three times."
+        },
+        {
+          "id": "B",
+          "text": "It displays the word Go once."
+        },
+        {
+          "id": "C",
+          "text": "It displays the numbers 0, 1 and 2."
+        },
+        {
+          "id": "D",
+          "text": "It displays the word Go and never stops."
+        }
+      ]
+    },
+    {
+      "id": "Y7_SYS_01",
+      "type": "multi_select",
+      "prompt": "Select all of the items below that are software.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A web browser"
+        },
+        {
+          "id": "B",
+          "text": "A keyboard"
+        },
+        {
+          "id": "C",
+          "text": "A photo-editing app"
+        },
+        {
+          "id": "D",
+          "text": "A hard drive"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_CODE_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "points = 5\npoints = points + 2\npoints = points - 1\nprint(points)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "id": "Y7_SEC_01",
+      "type": "multi_select",
+      "prompt": "Select all of the actions that make an online account safer.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Using a different password for each account."
+        },
+        {
+          "id": "B",
+          "text": "Using a long password made of several unrelated words."
+        },
+        {
+          "id": "C",
+          "text": "Using your own name and year of birth, so the password is easy to remember."
+        },
+        {
+          "id": "D",
+          "text": "Writing the password on a note attached to the screen."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_LOG_01",
+      "type": "ordering",
+      "prompt": "A program checks whether a password is long enough. Put the four instructions into a working order.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Display the result."
+        },
+        {
+          "id": "B",
+          "text": "Ask the user to type a password."
+        },
+        {
+          "id": "C",
+          "text": "Count the characters in the password."
+        },
+        {
+          "id": "D",
+          "text": "Compare the count with 8."
+        }
+      ]
+    },
+    {
+      "id": "Y7_PROG_01",
+      "type": "single_choice",
+      "prompt": "A student runs this program. They type Maria and press Enter. What is displayed after that?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "name = input(\"What is your name? \")\nprint(\"Hello \" + name)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hello Maria"
+        },
+        {
+          "id": "B",
+          "text": "Hello name"
+        },
+        {
+          "id": "C",
+          "text": "Hello"
+        },
+        {
+          "id": "D",
+          "text": "Maria Maria"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_SYS_01",
+      "type": "single_choice",
+      "prompt": "A student is typing an essay. The essay has never been saved. The power to the computer is suddenly cut off. When the computer is switched on again, the essay has gone. What is the best explanation?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
+        },
+        {
+          "id": "B",
+          "text": "The processor was damaged when the power stopped, so it lost the essay."
+        },
+        {
+          "id": "C",
+          "text": "The keyboard cleared the text it had sent when the power stopped."
+        },
+        {
+          "id": "D",
+          "text": "The essay was saved to storage, but storage needs power to keep files."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_DATA_01",
+      "type": "single_choice",
+      "prompt": "A row of 3 lamps is used to send signals. Each lamp can only be ON or OFF. How many different patterns can the row of 3 lamps show?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_SEC_01",
+      "type": "single_choice",
+      "prompt": "A student receives an email from an address they do not recognise. It says: \"Your school account will be closed today. Click this link and type your username and password to keep it open.\" What is the safest action?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not click the link, and report the email to a teacher or to the IT department."
+        },
+        {
+          "id": "B",
+          "text": "Click the link and type the username and password quickly, so the account stays open."
+        },
+        {
+          "id": "C",
+          "text": "Reply to the email and ask the sender whether the message is real."
+        },
+        {
+          "id": "D",
+          "text": "Change the account password first, then click the link and sign in with the new password."
+        }
+      ]
+    },
+    {
+      "id": "Y7_LOG_01",
+      "type": "single_choice",
+      "prompt": "Why does this plan not always work?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A program should display the larger of two numbers.\n\nA student writes this plan:\n1. Get number A.\n2. Get number B.\n3. If A is larger than B, display A.\n4. Stop."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It displays nothing when B is larger than A."
+        },
+        {
+          "id": "B",
+          "text": "It gets the numbers in the wrong order, so B should be collected first."
+        },
+        {
+          "id": "C",
+          "text": "It should test whether B is larger than A instead."
+        },
+        {
+          "id": "D",
+          "text": "It stops before the two numbers have been received."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_CODE_02",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "temperature = 15\n\nif temperature > 20:\n    print(\"Warm\")\nelse:\n    print(\"Cold\")\n\nprint(\"Done\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cold, then Done"
+        },
+        {
+          "id": "B",
+          "text": "Warm, then Done"
+        },
+        {
+          "id": "C",
+          "text": "Cold only"
+        },
+        {
+          "id": "D",
+          "text": "Warm, then Cold, then Done"
+        }
+      ]
+    },
+    {
+      "id": "Y7_DATA_01",
+      "type": "numeric",
+      "prompt": "Each lamp has the value shown above it. A lamp that is ON adds its value to the total. A lamp that is OFF adds nothing. What total is shown?",
+      "stimulus": {
+        "kind": "table",
+        "columns": [
+          "Value of lamp",
+          "8",
+          "4",
+          "2",
+          "1"
+        ],
+        "rows": [
+          [
+            "State of lamp",
+            "ON",
+            "OFF",
+            "ON",
+            "ON"
+          ]
+        ]
+      },
+      "options": []
+    },
+    {
+      "id": "Y7_PROG_02",
+      "type": "single_choice",
+      "prompt": "This program finds the area of one particular rectangle. It should work for any rectangle. Which single change would best achieve this?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "length = 4\nwidth = 4\narea = length * width\nprint(area)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Change lines 1 and 2 so that the user types the length and the width when the program runs."
+        },
+        {
+          "id": "B",
+          "text": "Change lines 1 and 2 to different numbers, such as 7 and 3."
+        },
+        {
+          "id": "C",
+          "text": "Change line 3 to area = length + width."
+        },
+        {
+          "id": "D",
+          "text": "Add print(length) and print(width) after line 4."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_NET_01",
+      "type": "single_choice",
+      "prompt": "A school connects all of its computers together on a network. Which task becomes possible only because the computers are connected?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A student opens the same shared file from any computer in the school."
+        },
+        {
+          "id": "B",
+          "text": "A student types text into a document."
+        },
+        {
+          "id": "C",
+          "text": "A student saves a file onto the computer they are sitting at."
+        },
+        {
+          "id": "D",
+          "text": "A student prints to a printer plugged directly into their own computer."
+        }
+      ]
+    },
+    {
+      "id": "Y7_LOG_02",
+      "type": "ordering",
+      "prompt": "The values held by A and B must end up swapped. Put the three steps into a working order.",
+      "stimulus": {
+        "kind": "text",
+        "content": "A holds the value 3. B holds the value 8. C is empty.\n\nEach one can hold only one value at a time. Copying a new value into it replaces whatever was there before."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Copy the value of A into C."
+        },
+        {
+          "id": "B",
+          "text": "Copy the value of B into A."
+        },
+        {
+          "id": "C",
+          "text": "Copy the value of C into B."
+        }
+      ]
+    },
+    {
+      "id": "Y7_CODE_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "total = 0\n\nfor n in [2, 5, 3]:\n    total = total + n\n\nprint(total)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "id": "Y7_SYS_02",
+      "type": "single_choice",
+      "prompt": "A greenhouse system has three parts: a sensor measures the temperature, a program decides whether the temperature is above 30 °C, and a motor opens the window. The sensor is tested and works correctly. The motor is tested and works correctly. The complete system still does not open the window on a hot day. Which part should be checked next?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The program, because its instructions decide when the window should open."
+        },
+        {
+          "id": "B",
+          "text": "The sensor, because it should be replaced."
+        },
+        {
+          "id": "C",
+          "text": "The motor, because it should be replaced."
+        },
+        {
+          "id": "D",
+          "text": "None of them. A second sensor should be added to the greenhouse."
+        }
+      ]
+    },
+    {
+      "id": "Y7_NET_01",
+      "type": "single_choice",
+      "prompt": "A student says: \"The internet and the web are the same thing.\" Which statement corrects this best?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The internet is the connection between computers around the world. The web is one of the services carried on it."
+        },
+        {
+          "id": "B",
+          "text": "The web is the connection between computers around the world. The internet is the collection of websites."
+        },
+        {
+          "id": "C",
+          "text": "They are the same, but web is the newer word for internet."
+        },
+        {
+          "id": "D",
+          "text": "The internet is used for email. The web is used for everything else."
+        }
+      ]
+    }
+  ]
+}

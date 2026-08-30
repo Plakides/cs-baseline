@@ -1,0 +1,779 @@
+{
+  "assessment": {
+    "version": "1.0",
+    "year": 9,
+    "title": "Charterhouse Almaty Computer Science Baseline — Year 9",
+    "question_count": 30
+  },
+  "questions": [
+    {
+      "id": "Y9_SYS_01",
+      "type": "single_choice",
+      "prompt": "A program's instructions have been loaded into memory. Which part of the computer carries out those instructions?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The processor"
+        },
+        {
+          "id": "B",
+          "text": "The hard drive, where the program file is kept"
+        },
+        {
+          "id": "C",
+          "text": "The screen, which shows what the program does"
+        },
+        {
+          "id": "D",
+          "text": "The router, which connects the computer to other computers"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_PROG_01",
+      "type": "single_choice",
+      "prompt": "What does this program do?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "for i in range(3):\n    print(\"Go\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It displays the word Go three times."
+        },
+        {
+          "id": "B",
+          "text": "It displays the word Go once."
+        },
+        {
+          "id": "C",
+          "text": "It displays the numbers 0, 1 and 2."
+        },
+        {
+          "id": "D",
+          "text": "It displays the word Go and never stops."
+        }
+      ]
+    },
+    {
+      "id": "Y9_DATA_01",
+      "type": "numeric",
+      "prompt": "Each 1 adds the value of its position. Each 0 adds nothing. What number does this pattern represent?",
+      "stimulus": {
+        "kind": "table",
+        "columns": [
+          "Value of a 1 in this position",
+          "16",
+          "8",
+          "4",
+          "2",
+          "1"
+        ],
+        "rows": [
+          [
+            "Pattern",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ]
+        ]
+      },
+      "options": []
+    },
+    {
+      "id": "ANCHOR_CODE_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "points = 5\npoints = points + 2\npoints = points - 1\nprint(points)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_SEC_01",
+      "type": "single_choice",
+      "prompt": "A student receives an email from an address they do not recognise. It says: \"Your school account will be closed today. Click this link and type your username and password to keep it open.\" What is the safest action?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not click the link, and report the email to a teacher or to the IT department."
+        },
+        {
+          "id": "B",
+          "text": "Click the link and type the username and password quickly, so the account stays open."
+        },
+        {
+          "id": "C",
+          "text": "Reply to the email and ask the sender whether the message is real."
+        },
+        {
+          "id": "D",
+          "text": "Change the account password first, then click the link and sign in with the new password."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_LOG_01",
+      "type": "ordering",
+      "prompt": "A program checks whether a password is long enough. Put the four instructions into a working order.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Display the result."
+        },
+        {
+          "id": "B",
+          "text": "Ask the user to type a password."
+        },
+        {
+          "id": "C",
+          "text": "Count the characters in the password."
+        },
+        {
+          "id": "D",
+          "text": "Compare the count with 8."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_SYS_01",
+      "type": "single_choice",
+      "prompt": "A student is typing an essay. The essay has never been saved. The power to the computer is suddenly cut off. When the computer is switched on again, the essay has gone. What is the best explanation?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
+        },
+        {
+          "id": "B",
+          "text": "The processor was damaged when the power stopped, so it lost the essay."
+        },
+        {
+          "id": "C",
+          "text": "The keyboard cleared the text it had sent when the power stopped."
+        },
+        {
+          "id": "D",
+          "text": "The essay was saved to storage, but storage needs power to keep files."
+        }
+      ]
+    },
+    {
+      "id": "Y9_PROG_01",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "def greet(name):\n    print(\"Hello \" + name)\n\nprint(\"Ready\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ready"
+        },
+        {
+          "id": "B",
+          "text": "Hello, then Ready"
+        },
+        {
+          "id": "C",
+          "text": "Ready, then Hello"
+        },
+        {
+          "id": "D",
+          "text": "Nothing is displayed"
+        }
+      ]
+    },
+    {
+      "id": "Y9_NET_01",
+      "type": "single_choice",
+      "prompt": "In a school, students can still open files from the school shared drive and print to the school printers. No websites will load, and email sent to addresses outside the school does not arrive. Which explanation best fits this evidence?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The school's connection to the internet has failed, while the local network is working."
+        },
+        {
+          "id": "B",
+          "text": "The local network has failed, while the internet connection is working."
+        },
+        {
+          "id": "C",
+          "text": "The computer holding the shared drive has failed."
+        },
+        {
+          "id": "D",
+          "text": "The network cable has been unplugged from every computer."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_DATA_01",
+      "type": "single_choice",
+      "prompt": "A row of 3 lamps is used to send signals. Each lamp can only be ON or OFF. How many different patterns can the row of 3 lamps show?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "id": "Y9_SYS_02",
+      "type": "multi_select",
+      "prompt": "A student types a number using a keyboard. The computer doubles the number and shows the answer on the screen. Select all of the statements that are correct.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The keyboard supplies the number to the computer."
+        },
+        {
+          "id": "B",
+          "text": "The processor carries out the doubling."
+        },
+        {
+          "id": "C",
+          "text": "The hard drive carries out the doubling."
+        },
+        {
+          "id": "D",
+          "text": "The screen keeps the answer permanently."
+        }
+      ]
+    },
+    {
+      "id": "ANCHOR_CODE_02",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "temperature = 15\n\nif temperature > 20:\n    print(\"Warm\")\nelse:\n    print(\"Cold\")\n\nprint(\"Done\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cold, then Done"
+        },
+        {
+          "id": "B",
+          "text": "Warm, then Done"
+        },
+        {
+          "id": "C",
+          "text": "Cold only"
+        },
+        {
+          "id": "D",
+          "text": "Warm, then Cold, then Done"
+        }
+      ]
+    },
+    {
+      "id": "Y9_CODE_02",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "def add_tax(price):\n    return price * 1.2\n\nprice = 100\nadd_tax(price)\nprint(price)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "Nothing is displayed"
+        }
+      ]
+    },
+    {
+      "id": "Y9_LOG_01",
+      "type": "single_choice",
+      "prompt": "Which age is not covered by these rules?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A cinema uses these rules for a ticket:\n\nIf the age is under 5, the ticket is free.\nIf the age is over 5, the ticket must be paid for."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "id": "Y9_PROG_03",
+      "type": "single_choice",
+      "prompt": "A list of numbers is given to these instructions. When does this code report True?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "def check(numbers):\n    for n in numbers:\n        if n < 0:\n            return False\n    return True"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Only when every number in the list is zero or greater"
+        },
+        {
+          "id": "B",
+          "text": "When at least one number in the list is zero or greater"
+        },
+        {
+          "id": "C",
+          "text": "Only when the first number in the list is zero or greater"
+        },
+        {
+          "id": "D",
+          "text": "When every number in the list is less than zero"
+        }
+      ]
+    },
+    {
+      "id": "Y9_DATA_02",
+      "type": "ordering",
+      "prompt": "Put the four values in order, from the smallest to the largest.",
+      "stimulus": {
+        "kind": "text",
+        "content": "Two of these values are written as patterns of binary digits.\n\nIn those patterns the digit positions are worth 8, 4, 2 and 1, reading from left to right."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1010"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "0110"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "id": "Y9_DATA_03",
+      "type": "single_choice",
+      "prompt": "Using the method described, how is the pattern 11010110 written?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A long pattern of binary digits can be written more shortly.\n\nThe digits are split into groups of four. In each group the positions are worth 8, 4, 2 and 1, reading from left to right.\n\nEach group is then written as a single symbol. Groups worth 0 to 9 use the digits 0 to 9. Groups worth 10, 11, 12, 13, 14 and 15 use the letters A, B, C, D, E and F."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D6"
+        },
+        {
+          "id": "B",
+          "text": "6D"
+        },
+        {
+          "id": "C",
+          "text": "136"
+        },
+        {
+          "id": "D",
+          "text": "B6"
+        }
+      ]
+    },
+    {
+      "id": "Y9_PROG_02",
+      "type": "multi_select",
+      "prompt": "Select all of the statements that are correct about this program.",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "def total_cost(price, quantity):\n    return price * quantity\n\nprint(total_cost(3, 4))\nprint(total_cost(4, 3))"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The two lines display the same number."
+        },
+        {
+          "id": "B",
+          "text": "In the second use, the value 4 is used as the price."
+        },
+        {
+          "id": "C",
+          "text": "The calculation must be written again before it can be used a second time."
+        },
+        {
+          "id": "D",
+          "text": "The value 3 is always used as the quantity."
+        }
+      ]
+    },
+    {
+      "id": "Y9_SYS_04",
+      "type": "single_choice",
+      "prompt": "Which part should be checked?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A logging system has exactly three parts and no others:\n\n1. A sensor sends a temperature reading every second.\n2. A program writes each reading it receives into a file.\n3. A display shows the reading most recently written to the file.\n\nThe file grows by one correct reading every second. The display never changes."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The display part"
+        },
+        {
+          "id": "B",
+          "text": "The sensor"
+        },
+        {
+          "id": "C",
+          "text": "The program that writes readings into the file"
+        },
+        {
+          "id": "D",
+          "text": "None of them can be ruled out from this evidence"
+        }
+      ]
+    },
+    {
+      "id": "Y9_LOG_02",
+      "type": "ordering",
+      "prompt": "Put the four steps into a working order so that the method finds the average of the numbers in a list.",
+      "stimulus": {
+        "kind": "text",
+        "content": "A method must find the average of the numbers in a list.\n\nThe average is the total of the numbers divided by how many numbers there are."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Add each number in the list to the running total."
+        },
+        {
+          "id": "B",
+          "text": "Set a running total to 0."
+        },
+        {
+          "id": "C",
+          "text": "Divide the running total by how many numbers are in the list."
+        },
+        {
+          "id": "D",
+          "text": "Display the result."
+        }
+      ]
+    },
+    {
+      "id": "Y9_CODE_03",
+      "type": "single_choice",
+      "prompt": "What will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "a = 2\nb = 5\n\nfor i in range(3):\n    a = a + b\n    b = b - 1\n\nprint(a, b)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14 2"
+        },
+        {
+          "id": "B",
+          "text": "17 2"
+        },
+        {
+          "id": "C",
+          "text": "14 5"
+        },
+        {
+          "id": "D",
+          "text": "7 4"
+        }
+      ]
+    },
+    {
+      "id": "Y9_PROG_04",
+      "type": "multi_select",
+      "prompt": "Select all of the statements that are correct about this program.",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "answer = \"\"\n\nwhile answer != \"yes\":\n    answer = input(\"Ready? \")\n\nprint(\"Starting\")"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The program keeps asking until the user types yes."
+        },
+        {
+          "id": "B",
+          "text": "Starting is displayed only after yes has been typed."
+        },
+        {
+          "id": "C",
+          "text": "The program asks the question exactly once."
+        },
+        {
+          "id": "D",
+          "text": "Starting is displayed as soon as the program begins."
+        }
+      ]
+    },
+    {
+      "id": "Y9_DATA_04",
+      "type": "numeric",
+      "prompt": "Codes are made from a fixed number of binary digits, and every digit can be 0 or 1. How many more different codes are possible using 6 digits than using 5 digits?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": []
+    },
+    {
+      "id": "ANCHOR_NET_01",
+      "type": "single_choice",
+      "prompt": "A school connects all of its computers together on a network. Which task becomes possible only because the computers are connected?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A student opens the same shared file from any computer in the school."
+        },
+        {
+          "id": "B",
+          "text": "A student types text into a document."
+        },
+        {
+          "id": "C",
+          "text": "A student saves a file onto the computer they are sitting at."
+        },
+        {
+          "id": "D",
+          "text": "A student prints to a printer plugged directly into their own computer."
+        }
+      ]
+    },
+    {
+      "id": "Y9_LOG_03",
+      "type": "single_choice",
+      "prompt": "Which word shows that this method is wrong?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A program must decide whether a word reads the same forwards and backwards.\n\nThe program checks only the first letter and the last letter. If those two letters are the same, it says the word reads the same both ways."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "steps"
+        },
+        {
+          "id": "B",
+          "text": "noon"
+        },
+        {
+          "id": "C",
+          "text": "tree"
+        },
+        {
+          "id": "D",
+          "text": "radar"
+        }
+      ]
+    },
+    {
+      "id": "Y9_SEC_01",
+      "type": "multi_select",
+      "prompt": "A school laptop was infected by harmful software after a program was downloaded from an unknown website. Select all of the actions that reduce the chance of this happening again.",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Installing programs only from sources the school has approved."
+        },
+        {
+          "id": "B",
+          "text": "Having downloaded programs checked by the school's security software before they are installed."
+        },
+        {
+          "id": "C",
+          "text": "Switching the laptop off at the end of each day."
+        },
+        {
+          "id": "D",
+          "text": "Downloading the same program again using a different web browser."
+        }
+      ]
+    },
+    {
+      "id": "Y9_NET_02",
+      "type": "single_choice",
+      "prompt": "One student sends a message to the other. What path does the message take?",
+      "stimulus": {
+        "kind": "text",
+        "content": "Two students are sitting in the same room.\n\nThey use an online chat service. Every message is first sent to the service's computers in another country. The service stores the message there, and then sends it on to the other user."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It travels to the service's computers in the other country, and then back to the second student in the room."
+        },
+        {
+          "id": "B",
+          "text": "It travels straight from one computer to the other and never leaves the room."
+        },
+        {
+          "id": "C",
+          "text": "It is held in the school's router until the second student opens the app."
+        },
+        {
+          "id": "D",
+          "text": "It travels to the school's shared drive, and the second student collects it from there."
+        }
+      ]
+    },
+    {
+      "id": "Y9_CODE_01",
+      "type": "numeric",
+      "prompt": "What number will this program display?",
+      "stimulus": {
+        "kind": "code",
+        "language": "python",
+        "content": "values = [3, 8, 5, 12, 7]\ntotal = 0\n\nfor v in values:\n    if v > 5:\n        total = total + v\n\nprint(total)"
+      },
+      "options": []
+    },
+    {
+      "id": "Y9_SEC_02",
+      "type": "single_choice",
+      "prompt": "Attackers steal the stored results from this website. Why do the users still have some protection?",
+      "stimulus": {
+        "kind": "text",
+        "content": "A website never stores a password as it was typed.\n\nEach password is put through a one-way process, and only the result is stored. The process cannot be reversed.\n\nWhen a user signs in, the typed password is put through the same process, and the two results are compared."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The stolen results cannot simply be reversed to reveal the passwords that were typed."
+        },
+        {
+          "id": "B",
+          "text": "The website changes every password each day, so the stolen results are already out of date."
+        },
+        {
+          "id": "C",
+          "text": "The attackers cannot reach the website, so they cannot use what they have stolen."
+        },
+        {
+          "id": "D",
+          "text": "The stolen results are the passwords, but written in a different language."
+        }
+      ]
+    },
+    {
+      "id": "Y9_SYS_03",
+      "type": "short_text",
+      "prompt": "Before the processor can carry out a program's instructions, those instructions are copied out of permanent storage into one other part of the computer. Which part is that?",
+      "stimulus": {
+        "kind": "none",
+        "content": null
+      },
+      "options": []
+    }
+  ]
+}
