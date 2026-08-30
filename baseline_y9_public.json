@@ -1,6 +1,6 @@
 {
   "assessment": {
-    "version": "1.0",
+    "version": "1.1",
     "year": 9,
     "title": "Charterhouse Almaty Computer Science Baseline — Year 9",
     "question_count": 30
@@ -17,11 +17,11 @@
       "options": [
         {
           "id": "A",
-          "text": "The processor"
+          "text": "The hard drive, where the program file is kept"
         },
         {
           "id": "B",
-          "text": "The hard drive, where the program file is kept"
+          "text": "The processor"
         },
         {
           "id": "C",
@@ -45,7 +45,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It displays the word Go three times."
+          "text": "It displays the numbers 0, 1 and 2."
         },
         {
           "id": "B",
@@ -53,7 +53,7 @@
         },
         {
           "id": "C",
-          "text": "It displays the numbers 0, 1 and 2."
+          "text": "It displays the word Go three times."
         },
         {
           "id": "D",
@@ -100,11 +100,11 @@
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "6"
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "5"
         },
         {
           "id": "C",
@@ -181,7 +181,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
+          "text": "The keyboard cleared the text it had sent when the power stopped."
         },
         {
           "id": "B",
@@ -189,7 +189,7 @@
         },
         {
           "id": "C",
-          "text": "The keyboard cleared the text it had sent when the power stopped."
+          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
         },
         {
           "id": "D",
@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Ready"
+          "text": "Nothing is displayed"
         },
         {
           "id": "B",
@@ -221,7 +221,7 @@
         },
         {
           "id": "D",
-          "text": "Nothing is displayed"
+          "text": "Ready"
         }
       ]
     },
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The school's connection to the internet has failed, while the local network is working."
+          "text": "The computer holding the shared drive has failed."
         },
         {
           "id": "B",
@@ -244,7 +244,7 @@
         },
         {
           "id": "C",
-          "text": "The computer holding the shared drive has failed."
+          "text": "The school's connection to the internet has failed, while the local network is working."
         },
         {
           "id": "D",
@@ -267,11 +267,11 @@
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "8"
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "6"
         },
         {
           "id": "D",
@@ -290,19 +290,19 @@
       "options": [
         {
           "id": "A",
-          "text": "The keyboard supplies the number to the computer."
-        },
-        {
-          "id": "B",
-          "text": "The processor carries out the doubling."
-        },
-        {
-          "id": "C",
           "text": "The hard drive carries out the doubling."
         },
         {
-          "id": "D",
+          "id": "B",
+          "text": "The keyboard supplies the number to the computer."
+        },
+        {
+          "id": "C",
           "text": "The screen keeps the answer permanently."
+        },
+        {
+          "id": "D",
+          "text": "The processor carries out the doubling."
         }
       ]
     },
@@ -318,7 +318,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Cold, then Done"
+          "text": "Warm, then Cold, then Done"
         },
         {
           "id": "B",
@@ -330,7 +330,7 @@
         },
         {
           "id": "D",
-          "text": "Warm, then Cold, then Done"
+          "text": "Cold, then Done"
         }
       ]
     },
@@ -373,11 +373,11 @@
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "5"
         },
         {
           "id": "B",
-          "text": "5"
+          "text": "4"
         },
         {
           "id": "C",
@@ -401,7 +401,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Only when every number in the list is zero or greater"
+          "text": "Only when the first number in the list is zero or greater"
         },
         {
           "id": "B",
@@ -409,7 +409,7 @@
         },
         {
           "id": "C",
-          "text": "Only when the first number in the list is zero or greater"
+          "text": "Only when every number in the list is zero or greater"
         },
         {
           "id": "D",
@@ -455,7 +455,7 @@
       "options": [
         {
           "id": "A",
-          "text": "D6"
+          "text": "B6"
         },
         {
           "id": "B",
@@ -467,7 +467,7 @@
         },
         {
           "id": "D",
-          "text": "B6"
+          "text": "D6"
         }
       ]
     },
@@ -487,11 +487,11 @@
         },
         {
           "id": "B",
-          "text": "In the second use, the value 4 is used as the price."
+          "text": "The calculation must be written again before it can be used a second time."
         },
         {
           "id": "C",
-          "text": "The calculation must be written again before it can be used a second time."
+          "text": "In the second use, the value 4 is used as the price."
         },
         {
           "id": "D",
@@ -510,11 +510,11 @@
       "options": [
         {
           "id": "A",
-          "text": "The display part"
+          "text": "The sensor"
         },
         {
           "id": "B",
-          "text": "The sensor"
+          "text": "The display part"
         },
         {
           "id": "C",
@@ -597,15 +597,15 @@
         },
         {
           "id": "B",
-          "text": "Starting is displayed only after yes has been typed."
-        },
-        {
-          "id": "C",
           "text": "The program asks the question exactly once."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Starting is displayed as soon as the program begins."
+        },
+        {
+          "id": "D",
+          "text": "Starting is displayed only after yes has been typed."
         }
       ]
     },
@@ -630,7 +630,7 @@
       "options": [
         {
           "id": "A",
-          "text": "A student opens the same shared file from any computer in the school."
+          "text": "A student prints to a printer plugged directly into their own computer."
         },
         {
           "id": "B",
@@ -642,7 +642,7 @@
         },
         {
           "id": "D",
-          "text": "A student prints to a printer plugged directly into their own computer."
+          "text": "A student opens the same shared file from any computer in the school."
         }
       ]
     },
@@ -657,7 +657,7 @@
       "options": [
         {
           "id": "A",
-          "text": "steps"
+          "text": "tree"
         },
         {
           "id": "B",
@@ -665,7 +665,7 @@
         },
         {
           "id": "C",
-          "text": "tree"
+          "text": "steps"
         },
         {
           "id": "D",
@@ -684,15 +684,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Installing programs only from sources the school has approved."
+          "text": "Switching the laptop off at the end of each day."
         },
         {
           "id": "B",
-          "text": "Having downloaded programs checked by the school's security software before they are installed."
+          "text": "Installing programs only from sources the school has approved."
         },
         {
           "id": "C",
-          "text": "Switching the laptop off at the end of each day."
+          "text": "Having downloaded programs checked by the school's security software before they are installed."
         },
         {
           "id": "D",
@@ -711,11 +711,11 @@
       "options": [
         {
           "id": "A",
-          "text": "It travels to the service's computers in the other country, and then back to the second student in the room."
+          "text": "It travels straight from one computer to the other and never leaves the room."
         },
         {
           "id": "B",
-          "text": "It travels straight from one computer to the other and never leaves the room."
+          "text": "It travels to the service's computers in the other country, and then back to the second student in the room."
         },
         {
           "id": "C",

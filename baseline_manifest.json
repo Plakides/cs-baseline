@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "schema": "charterhouse-baseline-manifest-v1",
   "assessments": {
     "7": {
@@ -7,21 +7,21 @@
       "question_count": 18,
       "target_minutes": 20,
       "public_file": "baseline_y7_public.json",
-      "version": "1.0"
+      "version": "1.1"
     },
     "8": {
       "title": "Year 8 Computer Science Baseline",
       "question_count": 30,
       "target_minutes": 40,
       "public_file": "baseline_y8_public.json",
-      "version": "1.0"
+      "version": "1.1"
     },
     "9": {
       "title": "Year 9 Computer Science Baseline",
       "question_count": 30,
       "target_minutes": 35,
       "public_file": "baseline_y9_public.json",
-      "version": "1.0"
+      "version": "1.1"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "assessment": {
-    "version": "1.0",
+    "version": "1.1",
     "year": 8,
     "title": "Charterhouse Almaty Computer Science Baseline — Year 8",
     "question_count": 30
@@ -18,11 +18,11 @@
       "options": [
         {
           "id": "A",
-          "text": "All three names"
+          "text": "Only the first name, Ana"
         },
         {
           "id": "B",
-          "text": "Only the first name, Ana"
+          "text": "All three names"
         },
         {
           "id": "C",
@@ -45,7 +45,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
+          "text": "The keyboard cleared the text it had sent when the power stopped."
         },
         {
           "id": "B",
@@ -53,7 +53,7 @@
         },
         {
           "id": "C",
-          "text": "The keyboard cleared the text it had sent when the power stopped."
+          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
         },
         {
           "id": "D",
@@ -73,11 +73,11 @@
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "6"
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "5"
         },
         {
           "id": "C",
@@ -100,7 +100,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Unwanted software was installed together with the game."
+          "text": "The internet connection has become slower, which makes the computer slow."
         },
         {
           "id": "B",
@@ -112,7 +112,7 @@
         },
         {
           "id": "D",
-          "text": "The internet connection has become slower, which makes the computer slow."
+          "text": "Unwanted software was installed together with the game."
         }
       ]
     },
@@ -155,7 +155,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It displays the word Go three times."
+          "text": "It displays the numbers 0, 1 and 2."
         },
         {
           "id": "B",
@@ -163,7 +163,7 @@
         },
         {
           "id": "C",
-          "text": "It displays the numbers 0, 1 and 2."
+          "text": "It displays the word Go three times."
         },
         {
           "id": "D",
@@ -186,11 +186,11 @@
         },
         {
           "id": "B",
-          "text": "A song is stored by a computer as a pattern of 0s and 1s."
+          "text": "Text is stored as letters, not as 0s and 1s."
         },
         {
           "id": "C",
-          "text": "Text is stored as letters, not as 0s and 1s."
+          "text": "A song is stored by a computer as a pattern of 0s and 1s."
         },
         {
           "id": "D",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Another computer sends the website data to the student's computer."
+          "text": "The cables hold the website data until someone asks for it."
         },
         {
           "id": "B",
@@ -244,7 +244,7 @@
         },
         {
           "id": "C",
-          "text": "The cables hold the website data until someone asks for it."
+          "text": "Another computer sends the website data to the student's computer."
         },
         {
           "id": "D",
@@ -290,11 +290,11 @@
       "options": [
         {
           "id": "A",
-          "text": "aaaaaaaaaa"
+          "text": "12345678"
         },
         {
           "id": "B",
-          "text": "12345678"
+          "text": "aaaaaaaaaa"
         },
         {
           "id": "C",
@@ -321,11 +321,11 @@
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "8"
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "6"
         },
         {
           "id": "D",
@@ -345,7 +345,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Cold, then Done"
+          "text": "Warm, then Cold, then Done"
         },
         {
           "id": "B",
@@ -357,7 +357,7 @@
         },
         {
           "id": "D",
-          "text": "Warm, then Cold, then Done"
+          "text": "Cold, then Done"
         }
       ]
     },
@@ -415,7 +415,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The price is fixed inside the program. The discount is supplied while the program runs."
+          "text": "The price is supplied while the program runs. The discount is fixed inside the program."
         },
         {
           "id": "B",
@@ -427,7 +427,7 @@
         },
         {
           "id": "D",
-          "text": "The price is supplied while the program runs. The discount is fixed inside the program."
+          "text": "The price is fixed inside the program. The discount is supplied while the program runs."
         }
       ]
     },
@@ -443,7 +443,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Program 2 still gives the correct total. Program 1 does not."
+          "text": "Program 1 still gives the correct total. Program 2 does not."
         },
         {
           "id": "B",
@@ -451,7 +451,7 @@
         },
         {
           "id": "C",
-          "text": "Program 1 still gives the correct total. Program 2 does not."
+          "text": "Program 2 still gives the correct total. Program 1 does not."
         },
         {
           "id": "D",
@@ -470,7 +470,7 @@
       "options": [
         {
           "id": "A",
-          "text": "A student opens the same shared file from any computer in the school."
+          "text": "A student prints to a printer plugged directly into their own computer."
         },
         {
           "id": "B",
@@ -482,7 +482,7 @@
         },
         {
           "id": "D",
-          "text": "A student prints to a printer plugged directly into their own computer."
+          "text": "A student opens the same shared file from any computer in the school."
         }
       ]
     },
@@ -507,19 +507,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Opening a file from the school shared drive."
-        },
-        {
-          "id": "B",
-          "text": "Printing to a printer on the school network."
-        },
-        {
-          "id": "C",
           "text": "Opening a news website."
         },
         {
-          "id": "D",
+          "id": "B",
+          "text": "Opening a file from the school shared drive."
+        },
+        {
+          "id": "C",
           "text": "Sending an email to someone outside the school."
+        },
+        {
+          "id": "D",
+          "text": "Printing to a printer on the school network."
         }
       ]
     },
@@ -535,11 +535,11 @@
       "options": [
         {
           "id": "A",
-          "text": "computer"
+          "text": "retupmoc"
         },
         {
           "id": "B",
-          "text": "retupmoc"
+          "text": "computer"
         },
         {
           "id": "C",
@@ -573,11 +573,11 @@
       "options": [
         {
           "id": "A",
-          "text": "The attacker also needs access to the code sent to the owner's phone."
+          "text": "The second step makes the stolen password longer and harder to guess."
         },
         {
           "id": "B",
-          "text": "The second step makes the stolen password longer and harder to guess."
+          "text": "The attacker also needs access to the code sent to the owner's phone."
         },
         {
           "id": "C",
@@ -605,15 +605,15 @@
         },
         {
           "id": "B",
-          "text": "The program displays 12 and then 20."
-        },
-        {
-          "id": "C",
           "text": "The two values in the brackets are the same every time the area instructions are used."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "The area instructions must be written again before they can be used a second time."
+        },
+        {
+          "id": "D",
+          "text": "The program displays 12 and then 20."
         }
       ]
     },
@@ -628,7 +628,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The files can now be reached from home, but reaching them depends on the internet connection working."
+          "text": "The files can still be reached only from inside the school, exactly as before."
         },
         {
           "id": "B",
@@ -640,7 +640,7 @@
         },
         {
           "id": "D",
-          "text": "The files can still be reached only from inside the school, exactly as before."
+          "text": "The files can now be reached from home, but reaching them depends on the internet connection working."
         }
       ]
     },
@@ -660,11 +660,11 @@
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "8"
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "6"
         },
         {
           "id": "D",
@@ -737,11 +737,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Method B usually checks far fewer names, but it works only because the list is in alphabetical order."
+          "text": "Method B usually checks far fewer names, and it works just as well on a list in any order."
         },
         {
           "id": "B",
-          "text": "Method B usually checks far fewer names, and it works just as well on a list in any order."
+          "text": "Method B usually checks far fewer names, but it works only because the list is in alphabetical order."
         },
         {
           "id": "C",
@@ -764,15 +764,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Using the same password for several different accounts."
+          "text": "Locking the screen when leaving the computer."
         },
         {
           "id": "B",
-          "text": "Installing a program from a link sent by a stranger."
+          "text": "Using the same password for several different accounts."
         },
         {
           "id": "C",
-          "text": "Locking the screen when leaving the computer."
+          "text": "Installing a program from a link sent by a stranger."
         },
         {
           "id": "D",

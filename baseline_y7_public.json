@@ -1,6 +1,6 @@
 {
   "assessment": {
-    "version": "1.0",
+    "version": "1.1",
     "year": 7,
     "title": "Charterhouse Almaty Computer Science Baseline — Year 7",
     "question_count": 18
@@ -18,7 +18,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It displays the word Go three times."
+          "text": "It displays the numbers 0, 1 and 2."
         },
         {
           "id": "B",
@@ -26,7 +26,7 @@
         },
         {
           "id": "C",
-          "text": "It displays the numbers 0, 1 and 2."
+          "text": "It displays the word Go three times."
         },
         {
           "id": "D",
@@ -45,19 +45,19 @@
       "options": [
         {
           "id": "A",
-          "text": "A web browser"
-        },
-        {
-          "id": "B",
           "text": "A keyboard"
         },
         {
+          "id": "B",
+          "text": "A web browser"
+        },
+        {
           "id": "C",
-          "text": "A photo-editing app"
+          "text": "A hard drive"
         },
         {
           "id": "D",
-          "text": "A hard drive"
+          "text": "A photo-editing app"
         }
       ]
     },
@@ -73,11 +73,11 @@
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "6"
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "5"
         },
         {
           "id": "C",
@@ -104,11 +104,11 @@
         },
         {
           "id": "B",
-          "text": "Using a long password made of several unrelated words."
+          "text": "Using your own name and year of birth, so the password is easy to remember."
         },
         {
           "id": "C",
-          "text": "Using your own name and year of birth, so the password is easy to remember."
+          "text": "Using a long password made of several unrelated words."
         },
         {
           "id": "D",
@@ -155,11 +155,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Hello Maria"
+          "text": "Hello name"
         },
         {
           "id": "B",
-          "text": "Hello name"
+          "text": "Hello Maria"
         },
         {
           "id": "C",
@@ -182,7 +182,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
+          "text": "The keyboard cleared the text it had sent when the power stopped."
         },
         {
           "id": "B",
@@ -190,7 +190,7 @@
         },
         {
           "id": "C",
-          "text": "The keyboard cleared the text it had sent when the power stopped."
+          "text": "The essay was only held in temporary memory, which loses its contents when the power stops."
         },
         {
           "id": "D",
@@ -213,11 +213,11 @@
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "8"
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "6"
         },
         {
           "id": "D",
@@ -263,7 +263,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It displays nothing when B is larger than A."
+          "text": "It stops before the two numbers have been received."
         },
         {
           "id": "B",
@@ -275,7 +275,7 @@
         },
         {
           "id": "D",
-          "text": "It stops before the two numbers have been received."
+          "text": "It displays nothing when B is larger than A."
         }
       ]
     },
@@ -291,7 +291,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Cold, then Done"
+          "text": "Warm, then Cold, then Done"
         },
         {
           "id": "B",
@@ -303,7 +303,7 @@
         },
         {
           "id": "D",
-          "text": "Warm, then Cold, then Done"
+          "text": "Cold, then Done"
         }
       ]
     },
@@ -371,7 +371,7 @@
       "options": [
         {
           "id": "A",
-          "text": "A student opens the same shared file from any computer in the school."
+          "text": "A student prints to a printer plugged directly into their own computer."
         },
         {
           "id": "B",
@@ -383,7 +383,7 @@
         },
         {
           "id": "D",
-          "text": "A student prints to a printer plugged directly into their own computer."
+          "text": "A student opens the same shared file from any computer in the school."
         }
       ]
     },
@@ -430,11 +430,11 @@
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "10"
         },
         {
           "id": "D",
-          "text": "10"
+          "text": "3"
         }
       ]
     },
@@ -449,11 +449,11 @@
       "options": [
         {
           "id": "A",
-          "text": "The program, because its instructions decide when the window should open."
+          "text": "The sensor, because it should be replaced."
         },
         {
           "id": "B",
-          "text": "The sensor, because it should be replaced."
+          "text": "The program, because its instructions decide when the window should open."
         },
         {
           "id": "C",
@@ -476,7 +476,7 @@
       "options": [
         {
           "id": "A",
-          "text": "The internet is the connection between computers around the world. The web is one of the services carried on it."
+          "text": "The internet is used for email. The web is used for everything else."
         },
         {
           "id": "B",
@@ -488,7 +488,7 @@
         },
         {
           "id": "D",
-          "text": "The internet is used for email. The web is used for everything else."
+          "text": "The internet is the connection between computers around the world. The web is one of the services carried on it."
         }
       ]
     }
